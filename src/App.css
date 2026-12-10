@@ -231,7 +231,7 @@
   }
 
   .page-title,
-  .product-section,
+  .product-list,
   .cart-panel {
     grid-column: 1;
     grid-row: auto;
