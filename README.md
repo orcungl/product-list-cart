@@ -1,49 +1,30 @@
 # Product List with Cart
 
-A responsive product listing and shopping cart application built with React and TypeScript.
-
-## Overview
-
-This project provides a product browsing experience where users can explore available products and manage items in a shopping cart.
-
-The application was developed as part of a Frontend Mentor challenge to practice React fundamentals, component-based architecture, TypeScript and state management.
+A simple product listing and shopping cart application built with React and TypeScript as part of a Frontend Mentor challenge.
 
 ## Features
 
-- Display products using structured JSON data.
-- Add products to the shopping cart.
-- Manage cart items and quantities.
-- Update the interface based on cart state.
-- Reusable React components.
-- TypeScript-based component props and data structures.
+- Browse products and add them to the cart.
+- Increase or decrease product quantities.
+- Remove products from the cart.
+- View the total price.
+- Select a payment method.
+- Review and confirm an order.
+- Responsive layout for mobile and desktop.
 
-## Technologies
+## Built With
 
 - React
 - TypeScript
-- JavaScript (JSX)
-- HTML
-- CSS
 - Vite
+- CSS
 
 ## Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-
-### Installation
 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-Navigate to the project directory:
-
-```bash
+git clone https://github.com/orcungl/product-list-cart.git
 cd product-list-cart
 ```
 
@@ -59,33 +40,10 @@ Start the development server:
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+## About
 
-## Project Structure
+This project was built to practice React fundamentals, including components, props, state management and event handling, while working on a small shopping cart application.
 
-```text
-product-list-cart/
-├── public/
-├── src/
-│   ├── components/
-│   ├── assets/
-│   ├── App.tsx
-│   └── main.tsx
-├── index.html
-├── package.json
-└── README.md
-```
+## Challenge
 
-## Learning Objectives
-
-This project focuses on:
-
-- Understanding React components and props.
-- Managing application state with React hooks.
-- Working with TypeScript in a React application.
-- Rendering dynamic data.
-- Organizing frontend application structure.
-
-## Acknowledgements
-
-Challenge provided by [Frontend Mentor](https://www.frontendmentor.io/).
+[Frontend Mentor – Product List with Cart](https://www.frontendmentor.io/challenges/product-list-with-cart-5MmqLVAp_d)
