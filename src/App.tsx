@@ -3,6 +3,7 @@ import Cart from './components/Cart'
 import OrderConfirmation from './components/OrderConfirmation'
 import { useState } from 'react'
 import OrderSuccess from './components/OrderSuccess'
+import './App.css'
 
 type CartItem = {
   name: string
@@ -73,10 +74,10 @@ function App() {
 
 
   return (
-    <main>
+    <main  className="app-container">
 
       {isOrderCompleted === false ? <> 
-      <h1>Desserts</h1>
+      <h1 className="page-title">Desserts</h1>
       <ProductList onAddToCart={addToCart} />
       <Cart cart={cart}
       onIncrease={increaseQuantity}

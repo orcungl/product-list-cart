@@ -11,12 +11,12 @@ function ProductList({ onAddToCart }: ProductListProps)
 {
     return (
 
-    <section>
+    <section className="product-list">
         <h2 >Products ({products.length})</h2> 
         
 
 
-        <div>
+        <div className="product-grid">
         {products.map((product) => (
             <ProductCard
             key = {product.name}

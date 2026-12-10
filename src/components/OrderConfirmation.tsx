@@ -30,7 +30,9 @@ function OrderConfirmation({ cart, total, setIsModalOpen, setCart, setIsOrderCom
 
     return (
         
-        <section>
+        <section className="order-modal">
+            <div className="modal-overlay">
+                
             <h2>Order Confirmation</h2>
             <p>Thank you for your order! Here are the details:</p>
             {cart.map((item) => (
@@ -52,7 +54,7 @@ function OrderConfirmation({ cart, total, setIsModalOpen, setCart, setIsOrderCom
             <button onClick={() => setIsModalOpen(false)}>Close</button>
             <button onClick={() => confirmOrder()}>Confirm Payment</button>
 
-
+            </div>
         </section>
 
 

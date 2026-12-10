@@ -12,16 +12,23 @@ function ProductCard({ name, category, price, image, onAddToCart }: ProductCardP
 {
 
     return (
-        <article>   
-            <img src={image} alt={name} />
-            <p>{category}</p>
-            <h3>{name}</h3>
-            <p>${price.toFixed(2)}</p>
+        <article className="product-card"> 
 
-            <button onClick ={() => onAddToCart({name, price})}>
+            <div className ="product-image-wrapper"> 
+
+                <button  className="add-to-cart-btn" onClick ={() => onAddToCart({name, price})}>
                 Add to Cart
+                </button>
 
-            </button>
+                <img className="product-image" src={image} alt={name} />
+
+            </div>
+            
+                <p className="product-category">{category}</p>
+                <h3 className="product-name">{name}</h3>
+                <p className="product-price">${price.toFixed(2)}</p>
+
+                
 
         </article>
 

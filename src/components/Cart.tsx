@@ -15,7 +15,7 @@ type CartProps = {
 function Cart({ cart, onIncrease, onDecrease, total, setIsModalOpen }: CartProps) {
 
   return (
-    <section>
+    <section className="cart-panel">
       <p>Your Cart: {cart.reduce((sum, item) => sum + item.quantity, 0)}</p>
         {cart.map((item) => (
           <p key = {item.name}> 
