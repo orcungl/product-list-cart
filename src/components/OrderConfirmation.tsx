@@ -30,8 +30,8 @@ function OrderConfirmation({ cart, total, setIsModalOpen, setCart, setIsOrderCom
 
     return (
         
-        <section className="order-modal">
-            <div className="modal-overlay">
+        <section className="modal-overlay">
+            <div className="order-modal">
                 
             <h2>Order Confirmation</h2>
             <p>Thank you for your order! Here are the details:</p>

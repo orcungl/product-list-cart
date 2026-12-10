@@ -18,11 +18,18 @@ function Cart({ cart, onIncrease, onDecrease, total, setIsModalOpen }: CartProps
     <section className="cart-panel">
       <p>Your Cart: {cart.reduce((sum, item) => sum + item.quantity, 0)}</p>
         {cart.map((item) => (
-          <p key = {item.name} className="cart-item"> 
-          {item.name} - Quantity: {item.quantity} - Price: ${(item.price * item.quantity).toFixed(2)}  
-          <button onClick={() => onIncrease(item)}>+</button>
-          <button onClick={() => onDecrease(item)}>-</button>
-          </p>
+          <p key={item.name} className="cart-item">
+            <span className="cart-item-description">
+            {item.name} - Quantity: {item.quantity}
+            </span>
+
+            <span className="cart-item-price">
+            Price: ${(item.price * item.quantity).toFixed(2)}
+            </span>
+
+            <button onClick={() => onIncrease(item)}>+</button>
+            <button onClick={() => onDecrease(item)}>-</button>
+      </p>
         ))}
 
         <p className="cart-total">
@@ -30,9 +37,11 @@ function Cart({ cart, onIncrease, onDecrease, total, setIsModalOpen }: CartProps
         </p>
 
         {cart.length === 0 ? <p>Your cart is empty</p> : null}
-
-        <button onClick={() => setIsModalOpen(true)}>Confirm Order</button>
-       
+        
+        
+          <button disabled={cart.length === 0} onClick={() => setIsModalOpen(true)}>
+          Confirm Order
+          </button>
         
     </section>
   )
